@@ -1,0 +1,8 @@
+{
+  "name": "My AI Assistant",
+  "description": "A clean, modern AI chatbot web application powered by Gemini with multi-turn context, customizable instructions, dark/light themes, and local conversation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
